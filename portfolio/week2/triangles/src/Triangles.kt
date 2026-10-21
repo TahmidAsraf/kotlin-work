@@ -6,7 +6,7 @@ import kotlin.math.sqrt
 
 typealias Triangle = Triple<Double,Double,Double>
 
-// Checks if the side lengths make a valid triangle
+// Checks if the side lengths make a proper triangle
 fun isValidTriangle(triangle: Triangle): Boolean {
 
     val a = triangle.first
@@ -32,4 +32,5 @@ fun triangleArea(triangle: Triangle): Double {
     val area = sqrt(s * (s - a) * (s - b) * (s - c))
 
     return area
+
 }
