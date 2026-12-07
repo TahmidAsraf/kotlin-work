@@ -17,6 +17,7 @@ class Triangle(val sideA: Double, val sideB: Double, val sideC: Double) {
 
     // finds the sum of all 3 sides
     val perimeter: Double
+        
         get() = sideA + sideB + sideC
 
     // calculates half of the perimeter
