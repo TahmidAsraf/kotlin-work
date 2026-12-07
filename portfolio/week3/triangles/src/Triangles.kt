@@ -1,4 +1,5 @@
-// COMP2850 Portfolio: Week 2
+// COMP2850 Portfolio: Week 3
+
 // Functions for working with triangle geometry
 
 
@@ -20,7 +21,7 @@ fun isValidTriangle(triangle: Triangle): Boolean {
 
 }
 
-// Calculates area of a triangle using Heron's formula /week 1
+// Calculates area of a triangle using Herons formula /week 1
 fun triangleArea(triangle: Triangle): Double {
 
     if (!isValidTriangle(triangle)) { // checks the valididy of triangle beforehand
