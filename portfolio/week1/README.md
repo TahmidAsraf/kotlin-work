@@ -9,7 +9,7 @@ in those subsections, are of particular relevance.
 
 ## Instructions
 
-In `src/Main.kt`, write a program that uses [Heron's formula][heron] to compute
+In `src/Main1.kt`, write a program that uses [Heron's formula][heron] to compute
 the area of a triangle, given the lengths of its three sides.
 
 The three side lengths must be provided as command line arguments. You can
