@@ -18,7 +18,7 @@ s = (a +b + c)* 0.5
 
  */
 
-fun main(args: Array<string>)
+fun main(args: Array<String>)
 {
 
 
